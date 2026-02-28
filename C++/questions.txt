@@ -1,0 +1,10 @@
+1. How many countries in our world?
+2. Which country is the biggest in the world?
+3. Which is the smallest country
+4. How many hours in one day?
+5. How many minutes in one hour?
+6. Which city is the capital of USA?
+7. Which city is the capital of UK?
+8. Which city is the capital of Uzbekistan?
+Which city is the capital of France?
+Which city is the capital of Germany?
